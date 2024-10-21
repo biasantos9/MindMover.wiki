@@ -29,6 +29,7 @@ After analyzing the classification report provided by each one of the mentioned 
 ![ind1](https://github.com/user-attachments/assets/eaf1306c-4420-4f49-a547-8f154b956363)
 
 In table 3, it's presented the final classification report (with recall, accuracy and f1-score) for each class for the selected model and feature.
+
 ![class1](https://github.com/user-attachments/assets/73c2f43c-3c51-44a3-aec3-228759b76967)
 
 However, the metrics obtained for each model weren't satisfactory due to the high influence of noise and signal artifacts.
