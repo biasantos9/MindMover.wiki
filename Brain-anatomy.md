@@ -4,6 +4,9 @@ Frontal lobe: Located in the anterior region of the brain, it is the largest lob
 Parietal lobe: Located on the middle top of the cortex, this segment helps a person identify objects and understand spatial relationships. The parietal lobe is also involved in regulating touch and pain. Another important region in the parietal lobe is Wernicke’s area, which helps us understand spoken language.
 Temporal lobe: Positioned on the lateral sides of the brain, it houses functions such as hearing, verbal memory, language processing and visual recognition.
 Occipital lobe: Lobe in the posterior part of the brain that is specialized in processing visual information from the eyes.
+![brainlobes](https://github.com/user-attachments/assets/05dd436a-667c-474e-8a18-c37612f6b278)
+
+
 
 When it comes to inner speech, there are several key brain regions involved. These include:
 
