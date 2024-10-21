@@ -1,0 +1,21 @@
+Impairment is a difficult problem that millions of people deal with every single day. The capacity to adapt to every new situation that appears is much more difficult than it looks, regarding accessibility, transportation, daily tasks, among others. Globally, the incidence and prevalence number of traumatic amputation increased from 11.37 million and 370.25 million in 1990, to 13.23 million and 552.45 million in 2019, with a raise of 16.4 and 49.2%, respectively [2]. In 2017, 57.7 million people were living with limb amputation due to traumatic causes worldwide. Leading traumatic causes of limb amputation were falls (36.2%), road injuries (15.7%), other transportation injuries (11.2%), and mechanical forces (10.4%). The highest number of prevalent traumatic amputations was in East Asia and South Asia followed by Western Europe, North Africa, and the Middle East, high-income North America and Eastern Europe. Based on these prevalence estimates, approximately 75,850 prosthetists are needed globally to treat people with traumatic amputations [3].
+
+The global prosthetic arm market is evaluated at US$ 880.783 million for the year 2019 growing at a CAGR of 12.54% reaching the market size of US$ 2014.162 million by the year 2026 [4]. Amputation causes disability, severely impairs human mobility and physical function, and has imposed a significant global health economic burden over the past several decades. The leading cause of amputation varies from region to region, peripheral vascular disease and diabetes have become the most important causes of amputation in developed countries [2]. The adult rejection rate for myoelectric and body-powered upper-limb prostheses are estimated at 23% and 27%, respectively [1]. It is considered that 20% of persons with limb deficiency do not try any active or passive solutions. The limited users’ acceptance represents a huge problem in commercially-available prostheses and emphasizes that something is still missing in the provided solutions. [5].
+
+The possibility to have a robotic arm that substitutes one upper limb and the goal to control it by thought provides more independence to the users and reduces the time spent on relatively simple tasks. The main goal of our project is from an electroencephalography (EEG) signal being able to select and extract features of interest that allows the user to move a robot arm according to an inner thought command. Inner speech is defined as the internalized process in which the person thinks in pure meanings, generally associated with an auditory imagery of own inner “voice”. It is also referred to as verbal thinking, inner speaking, covert self-talk, internal monologue, internal speech and internal dialogue [6].
+
+To accomplish this, the projects rely on a dataset obtained from an experiment involving EEG signal collection from ten individuals. The participants were asked to think internal directional commands such as “up”, “down”, “left” and “right”. All the supporting documents used in this project can be found in the "Documents" section, as well as the folder containing all the developed code files, and also the teaser.
+
+Keywords: EEG, robot arm, inner thought, controller
+
+![scheme_robarm](https://github.com/user-attachments/assets/e6a53277-4713-4e91-bdfe-3ad4640db9ff)
+
+
+References
+[1] https://www.medicaldevice-network.com/features/robotic-powered-prostheses-state-of-play/?cf-view
+[2] https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2023.1258853/full
+[3] https://journals.sagepub.com/doi/full/10.1177/0309364620972258
+[4] https://www.businesswire.com/news/home/20210819005445/en/Worldwide-Prosthetic-Arm-Industry-to-2026---by-Type-Product-and-Geography---ResearchAndMarkets.com#:~:text=The%20global%20prosthetic%20arm%20market%20is%20evaluated%20at,of%20US%24%202014.162%20million%20by%20the%20year%202026.
+[5] https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0289978
+[6] https://www.nature.com/articles/s41597-022-01147-2
+[7] https://publishing.aip.org/publications/latest-content/bleak-cyborg-future-from-brain-computer-interfaces-if-were-not-careful/
