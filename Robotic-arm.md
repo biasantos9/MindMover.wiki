@@ -1,4 +1,3 @@
-Robotic arm
 In medicine, robotics can play several different roles that may include enhancing performance, assisting rehabilitation, drug delivery systems, prosthetics, automating diagnostic procedures and much more. Here are presented a few of its applications and characteristics:
 
 ### Rehabilitation Robots
