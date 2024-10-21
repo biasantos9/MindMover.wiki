@@ -1,3 +1,5 @@
+Since real-time acquisition and classification of EEG signals are expected, it was necessary to determine a trigger for the classifying a 2,5 second signal segment. To achieve that, event related potentials analysis was conducted.
+
 After pre-processing and extraction of the selected features, it becomes necessary to classify them accordingly to different models before stepping to the neurofeedback stage. In this step, a multiclass classification problem ("up", "down", "left" and "right") was addressed.
 
 The mentioned dataset is balanced, as indicated in table 1. 20% was reseved as the test set, while the remaining 80% was used as training set. The models were evaluated through cross-validation with 5 folds, employing a validation set comprising 20% of the training set.
