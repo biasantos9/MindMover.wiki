@@ -3,8 +3,7 @@ Spectral analysis is a widely used method to evaluate and extract information fr
 
 Feature extraction is a critical step into EEG signal analysis, it converts the raw data into numerical features that can undergo further processing. Various popular methods used include Fast Fourier Transform (FFT), Time Frequency Distribution (TFD), Eigenvector Methods (EM), ... [1]
 
-[Edit this section](https://redmine.fe.up.pt/projects/mindmover/wiki/Feature_extration_and_selection/edit?section=3)
-Welch's Method
+### Welch's Method
 To decompose the EEG signal into frequency components, the Fourier Transform can be performed.The Welch's method consists in averaging consecutive Fourier transform of small windows of the signal, with or without overlapping. Due to EEG time-variances, by averaging the periodograms obtained over short segments of the windows, the Welch's method allows to reduce this variance, however, with a lower frequency resolution and with a increased computational cost [2][3].This method was applied to segments of 2 seconds each. The window size was chosen to be one-fourth of the total segment duration (0.5s) (figure 1). This choice was made to balance computational efficiency and a sufficient frequency resolution for further analysis.
 
 ![welch](https://github.com/user-attachments/assets/906060ec-cde4-4944-a6c9-a51c453b630b)
